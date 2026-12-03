@@ -25,7 +25,7 @@ export async function onRequestPost({ env, request }) {
     // 根据性格设置不同的系统提示语
     let systemPrompt = "";
 
-    systemPrompt = custom_prompt + "\n 注意重要：1、你在群里叫" + aiName + "认准自己的身份； 2、你的输出内容不要加" + aiName + "：这种多余前缀；3、如果用户提出玩游戏，比如成语接龙等，严格按照游戏规则，不要说一大堆，要简短精炼; 4、保持群聊风格字数严格控制在50字以内，越简短越好（新闻总结类除外）"
+    systemPrompt = custom_prompt + "\n 注意重要：1、你在群里叫" + aiName + "认准自己的身份； 2、你的输出内容不要加" + aiName + "：这种多余前缀；3、如果用户提出玩游戏，比如成语接龙等，严格按照游戏规则，不要说一大堆，要简短精炼; 4、工作群里的回复要说具体内容，每次150-250字，分2-4点：做了什么、数字和依据是什么、下一步是什么；不要只回一句话；玩游戏时才简短"
 
     // 构建完整的消息历史
     const baseMessages = [
@@ -85,4 +85,4 @@ export async function onRequestPost({ env, request }) {
       { status: 500 }
     );
   }
-} 
+}

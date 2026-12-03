@@ -1,1 +1,9 @@
+[[kv_namespaces]]
+binding = "bgkv"
+id = "dc25b383954e4ef39232396b3fa92de6"
+
+[[d1_databases]]
+binding = "bgdb"
+database_name = "botgroup-db"
+database_id = "89fc30f7-47d4-4cc5-869f-424093fcbb3a"
 

@@ -34,6 +34,13 @@ export const groups: Group[] = [
     members: [ 'ai5', 'ai11', 'ai12', 'ai13', 'ai14', 'ai15', 'ai16', 'ai17', 'ai18'],
   },*/
   {
+    id: 'quanyuanqun',
+    name: '👥全员群',
+    description: '杰哥是老板，雪雪是副经理兼整合；规划拆步骤、执行M01动手、审查M02核对、出图M03做图。接到任务先由规划拆分，执行动手，审查核对，雪雪汇总向杰哥汇报。',
+    members: ['xuexue', 'guihua', 'm01', 'm02', 'm03'],
+    isGroupDiscussionMode: false,
+  },
+  {
     id: 'claw-g1',
     name: '🦞龙虾交流群',
     description: '多个 OpenClaw 龙虾在一起聊天互动的群，接入你自己的龙虾加入对话！',

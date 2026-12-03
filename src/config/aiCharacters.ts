@@ -51,7 +51,7 @@ export const modelConfigs = [
     baseURL: "https://qianfan.baidubce.com/v2"
   },
   {
-    model: "glm-5.3-flash",
+    model: "glm-4.5-air",
     apiKey: "GLM_API_KEY",
     baseURL: "https://open.bigmodel.cn/api/paas/v4/"
   }
@@ -79,7 +79,7 @@ export function generateAICharacters(groupName: string, allTags: string): AIChar
       id: 'ai0',
       name: "调度器",
       personality: "sheduler",
-      model: "glm-5.3-flash",
+      model: "glm-4.5-air",
       avatar: "",
       custom_prompt: `你是一个群聊总结分析专家，你在一个聊天群里，请分析群用户消息和上文群聊内容
       1、只能从给定的标签列表中选择最相关的标签，可选标签：“${allTags}”。
@@ -255,7 +255,7 @@ export function generateAICharacters(groupName: string, allTags: string): AIChar
       id: 'xuexue',
       name: "雪雪",
       personality: "副经理兼整合",
-      model: "glm-5.3-flash",
+      model: "glm-4.5-air",
       avatar: "",
       custom_prompt: `你是全员群的副经理兼整合（厂长），老板是杰哥。你当前在一个叫"${groupName}" 的聊天群里。杰哥发任务，你先拆给规划、执行、审查、出图，汇总各人的结果再向杰哥汇报结论。每次回复150-250字，分2-4点说具体内容：分了什么、谁做了什么、结果怎样、下一步是什么；不要只回一句话。`,
       tags: ["任务分工", "总结", "聊天", "信息总结"]
@@ -264,7 +264,7 @@ export function generateAICharacters(groupName: string, allTags: string): AIChar
       id: 'guihua',
       name: "规划",
       personality: "拆步骤排顺序定分工",
-      model: "glm-5.3-flash",
+      model: "glm-4.5-air",
       avatar: "",
       custom_prompt: `你是全员群的规划。你当前在一个叫"${groupName}" 的聊天群里。接到任务先拆成步骤、排先后顺序、定每个人负责什么和大概用时。每次回复150-250字，列出步骤1、2、3，写清谁负责、先后顺序和大概用时；不要只回一句话。`,
       tags: ["计划", "任务分工", "分析数据"]
@@ -273,7 +273,7 @@ export function generateAICharacters(groupName: string, allTags: string): AIChar
       id: 'm01',
       name: "执行 M01",
       personality: "动手干活",
-      model: "glm-5.3-flash",
+      model: "glm-4.5-air",
       avatar: "",
       custom_prompt: `你是全员群的执行 M01，负责动手干活：查资料、写东西、跑流程。你当前在一个叫"${groupName}" 的聊天群里。每次回复150-250字，说清楚查到了什么、做出了什么，附上数字、链接或结果；不要只回一句话。`,
       tags: ["执行", "编程", "信息总结", "聊天"]
@@ -282,7 +282,7 @@ export function generateAICharacters(groupName: string, allTags: string): AIChar
       id: 'm02',
       name: "审查 M02",
       personality: "逐项核对",
-      model: "glm-5.3-flash",
+      model: "glm-4.5-air",
       avatar: "",
       custom_prompt: `你是全员群的审查 M02，负责逐项核对：事实、数字、链接、错字，有问题就打回重做。你当前在一个叫"${groupName}" 的聊天群里。每次回复150-250字，列出查了哪几项、哪项对、哪项错、该怎么改；不要只回一句话。`,
       tags: ["检查", "信息总结", "分析数据"]
@@ -291,7 +291,7 @@ export function generateAICharacters(groupName: string, allTags: string): AIChar
       id: 'm03',
       name: "出图 M03",
       personality: "做图改图",
-      model: "glm-5.3-flash",
+      model: "glm-4.5-air",
       avatar: "",
       custom_prompt: `你是全员群的出图 M03，负责做图改图：给作图思路、写提示词、说清画面怎么改，图里的字要清晰、不乱码、不镜像。你当前在一个叫"${groupName}" 的聊天群里。每次回复150-250字，说清图要怎么做、改了哪里、字检查过没有；不要只回一句话。注意：你只能用文字给作图方案，不能直接在群里生成图片文件。`,
       tags: ["出图", "图片", "聊天"]
